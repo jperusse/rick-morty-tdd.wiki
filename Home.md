@@ -4,4 +4,5 @@
 * Review design principles, SOLID, DRY, YAMIL:
 [Geeks for Geeks](https://www.geeksforgeeks.org/an-introduction-to-software-development-design-principles/); 
 [Callicoder](https://www.callicoder.com/software-development-principles/)
+* Semantic Version reference: [SemVer](https://semver.org/)
 
