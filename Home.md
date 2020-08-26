@@ -1,14 +1,16 @@
 # Welcome to the rick-morty-tdd wiki!
-> TDD with Python
-> > Rubik's Code
+## TDD with Python
+> Rubik's Code
 * Based on the Example of TDD using Python: [Rubik's Code TDD with Python](https://rubikscode.net/2019/03/04/test-driven-development-tdd-with-python/)
 * See how to mock objects: [Rubik's Code TDD with Python to mock objects](https://rubikscode.net/2019/03/11/test-driven-development-tdd-with-python-mock-objects/)
-> > ByteScout
-* [Examples](https://bytescout.com/blog/test-driven-development-in-python.html)
-> Software design
+> ByteScout
+* [Examples of TDD using Python](https://bytescout.com/blog/test-driven-development-in-python.html)
+## Software design
 * Review design principles, SOLID, DRY, YAMIL:
 [Geeks for Geeks](https://www.geeksforgeeks.org/an-introduction-to-software-development-design-principles/); 
 [Callicoder](https://www.callicoder.com/software-development-principles/)
-> Software versioning
+## Software versioning
 * Semantic Version reference: [SemVer](https://semver.org/)
+## Containers
+* [Docker](https://www.docker.com/)
 
