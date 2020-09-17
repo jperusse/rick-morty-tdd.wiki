@@ -5,6 +5,8 @@
 * See how to mock objects: [Rubik's Code TDD with Python to mock objects](https://rubikscode.net/2019/03/11/test-driven-development-tdd-with-python-mock-objects/)
 > ByteScout
 * [Examples of TDD using Python](https://bytescout.com/blog/test-driven-development-in-python.html)
+> Python programming tutorials
+* [Python Programming Net](https://pythonprogramming.net/introduction-learn-python-3-tutorials/)
 ## Software design
 * Review design principles, SOLID, DRY, YAMIL:
 [Geeks for Geeks](https://www.geeksforgeeks.org/an-introduction-to-software-development-design-principles/); 
