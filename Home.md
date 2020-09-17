@@ -7,6 +7,7 @@
 * [Examples of TDD using Python](https://bytescout.com/blog/test-driven-development-in-python.html)
 > Python programming tutorials
 * [Python Programming Net](https://pythonprogramming.net/introduction-learn-python-3-tutorials/)
+* [Official Python version 3 tutorials](https://docs.python.org/3/tutorial/index.html)
 ## Software design
 * Review design principles, SOLID, DRY, YAMIL:
 [Geeks for Geeks](https://www.geeksforgeeks.org/an-introduction-to-software-development-design-principles/); 
