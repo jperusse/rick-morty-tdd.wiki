@@ -8,6 +8,9 @@
 > Python programming tutorials
 * [Python Programming Net](https://pythonprogramming.net/introduction-learn-python-3-tutorials/)
 * [Official Python version 3 tutorials](https://docs.python.org/3/tutorial/index.html)
+> Python References
+* [Python Language Reference](https://docs.python.org/3/reference/index.html#reference-index)
+* [Python Standard Library](https://docs.python.org/3/library/index.html#library-index)
 ## Software design
 * Review design principles, SOLID, DRY, YAMIL:
 [Geeks for Geeks](https://www.geeksforgeeks.org/an-introduction-to-software-development-design-principles/); 
